@@ -30,3 +30,9 @@ Leave anything as `null` and it hides itself.
    - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` record for `www` → `omgitsrhirhi.github.io`
 3. Back in **Settings → Pages**, confirm the custom domain shows `omgitsrhirhi.com`, wait for the DNS check, then tick **Enforce HTTPS**.
+
+## Links page (Beacons replacement)
+- Lives at **omgitsrhirhi.com/links** (and **omgitsrhirhi.com/codes** jumps straight to the codes).
+- It reads the same `content.js`, so socials, featured links and partner codes update both pages at once.
+- Links-page-only bits are in `content.js` under `linksPage`, `support` and `moreLinks`.
+- To add a sponsor or code: add an item to the "Discounts & coupons" group in `partnerGroups` with `name`, `category`, `url`, `code` (or `null`), and an optional `perk` like `"20% off"` and `ageNote` like `"19+"`.
