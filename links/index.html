@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>omgitsrhirhi · links, codes & the cosmic forest</title>
+  <meta name="description" content="Every omgitsrhirhi link in one place: Twitch, the Cosmic Forest Discord, socials, discount codes and ways to support Rhi.">
+  <meta property="og:title" content="omgitsrhirhi · the cosmic forest">
+  <meta property="og:description" content="Twitch, Discord, socials, sponsor codes & more, all in one place 🍄">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://omgitsrhirhi.com/links/">
+  <meta property="og:image" content="https://omgitsrhirhi.com/assets/rhirhi.jpg">
+  <meta name="theme-color" content="#120f24">
+  <link rel="canonical" href="https://omgitsrhirhi.com/links/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root {
+      --night: #120f24;
+      --forest: #0f2219;
+      --moss: #1d3a2b;
+      --card: rgba(255, 255, 255, .06);
+      --card-hover: rgba(255, 255, 255, .11);
+      --line: rgba(255, 255, 255, .12);
+      --text: #f3eefb;
+      --muted: #b9b0cc;
+      --gold: #e2bd62;
+      --glow: #b78bff;
+      --glow2: #6fe0ff;
+      --shroom: #ff7ac8;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "DM Sans", system-ui, sans-serif;
+      --hand: "Caveat", cursive;
+      --r: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font: 400 16px/1.55 var(--sans);
+      background: var(--night);
+      overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(183,139,255,.30), transparent 55%),
+        radial-gradient(ellipse at 10% 60%, rgba(111,224,255,.10), transparent 45%),
+        radial-gradient(ellipse at 95% 85%, rgba(255,122,200,.10), transparent 45%),
+        linear-gradient(180deg, var(--night) 0%, #15122b 45%, var(--forest) 100%);
+    }
+    /* twinkling stars */
+    .stars, .stars::after {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent),
+        radial-gradient(1px 1px at 28% 72%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 47% 33%, #fff, transparent),
+        radial-gradient(1px 1px at 66% 12%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 82% 48%, #fff, transparent),
+        radial-gradient(1px 1px at 91% 22%, #fff, transparent),
+        radial-gradient(1px 1px at 7% 52%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 58% 88%, #fff, transparent),
+        radial-gradient(1px 1px at 37% 8%, #fff, transparent),
+        radial-gradient(1px 1px at 74% 66%, #fff, transparent);
+      opacity: .55;
+    }
+    .stars::after { content: ""; transform: translate(4%, 6%) scale(1.1); opacity: .35; animation: twinkle 6s ease-in-out infinite alternate; }
+    @keyframes twinkle { from { opacity: .15; } to { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { .stars::after { animation: none; } }
+
+    .wrap { position: relative; z-index: 1; max-width: 520px; margin: 0 auto; padding: 36px 18px 140px; }
+
+    /* header */
+    .top { text-align: center; }
+    .share {
+      position: absolute; top: 16px; right: 16px; width: 40px; height: 40px; border-radius: 50%;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; font-size: 15px;
+    }
+    .share:hover { background: var(--card-hover); }
+    .avatar {
+      width: 112px; height: 112px; margin: 0 auto 14px; border-radius: 50%; padding: 3px;
+      background: conic-gradient(from 200deg, var(--glow), var(--glow2), var(--shroom), var(--gold), var(--glow));
+      box-shadow: 0 0 34px rgba(183,139,255,.45);
+    }
+    .avatar img, .avatar span {
+      width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: grid; place-items: center;
+      background: var(--night); border: 3px solid var(--night); font: 600 34px var(--serif); color: var(--gold);
+    }
+    h1 { margin: 0; font: 600 30px/1.1 var(--serif); letter-spacing: -.01em; }
+    h1 em { font-style: italic; color: var(--gold); font-weight: 400; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .tagline { margin: 10px auto 0; max-width: 360px; font: 700 21px/1.2 var(--hand); color: var(--glow2); }
+    .socials { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 18px 0 6px; }
+    .socials a {
+      width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+      color: var(--text); background: var(--card); border: 1px solid var(--line); font-size: 18px; text-decoration: none;
+      transition: transform .15s, background .15s, box-shadow .15s;
+    }
+    .socials a:hover, .socials a:focus-visible { background: var(--card-hover); transform: translateY(-2px); box-shadow: 0 0 18px rgba(183,139,255,.4); }
+
+    /* quick jump chips */
+    .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+    .chips a {
+      font-size: 13px; font-weight: 500; color: var(--text); text-decoration: none;
+      padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); background: rgba(0,0,0,.18);
+    }
+    .chips a:hover { border-color: var(--glow); }
+
+    /* sections */
+    section { margin-top: 30px; scroll-margin-top: 16px; }
+    h2 {
+      margin: 0 0 12px; font: 600 13px var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold);
+      display: flex; align-items: center; gap: 10px;
+    }
+    h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+    .hint { margin: -4px 0 12px; color: var(--muted); font-size: 13px; }
+
+    /* buttons */
+    .btn {
+      display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 16px; margin-bottom: 10px;
+      color: var(--text); text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: var(--r);
+      transition: background .15s, transform .15s, border-color .15s, box-shadow .15s;
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    }
+    .btn:hover, .btn:focus-visible { background: var(--card-hover); transform: translateY(-1px); border-color: rgba(183,139,255,.55); box-shadow: 0 6px 24px -10px rgba(183,139,255,.6); }
+    .btn > i:first-child { width: 38px; height: 38px; flex: none; border-radius: 12px; display: grid; place-items: center; background: rgba(183,139,255,.16); color: var(--glow); font-size: 17px; }
+    .btn span { flex: 1; min-width: 0; }
+    .btn strong { display: block; font-weight: 700; font-size: 15.5px; }
+    .btn small { display: block; color: var(--muted); font-size: 13px; }
+    .btn .go { color: var(--muted); font-size: 13px; }
+    .btn.hero { background: linear-gradient(120deg, rgba(88,101,242,.35), rgba(183,139,255,.22)); border-color: rgba(183,139,255,.45); }
+    .btn.hero > i:first-child { background: #5865F2; color: #fff; }
+
+    /* twitch + youtube */
+    .player { position: relative; aspect-ratio: 16/9; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); background: #000; box-shadow: 0 0 40px -12px rgba(183,139,255,.55); }
+    .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .sched { text-align: center; margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+
+    /* codes */
+    .code-card {
+      position: relative; padding: 14px 16px; margin-bottom: 10px; border-radius: var(--r);
+      background: var(--card); border: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center;
+    }
+    .code-card .name { font-weight: 700; font-size: 15.5px; }
+    .code-card .perk { grid-column: 1; color: var(--glow2); font-size: 14px; font-weight: 500; }
+    .code-card .cat { grid-column: 1; color: var(--muted); font-size: 12.5px; }
+    .code-card .actions { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+    .pill {
+      font: 700 13px var(--sans); padding: 8px 12px; border-radius: 11px; text-align: center; cursor: pointer; text-decoration: none; white-space: nowrap;
+      border: 1px dashed var(--gold); color: var(--gold); background: rgba(226,189,98,.08);
+    }
+    .pill.shop { border: 0; background: var(--glow); color: #1b1235; }
+    .pill:hover { filter: brightness(1.12); }
+    .age { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 6px; background: rgba(255,122,200,.18); color: var(--shroom); vertical-align: 2px; }
+    .mini { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .mini .btn { margin: 0; padding: 12px; flex-direction: column; align-items: flex-start; gap: 4px; }
+    .mini .btn strong { font-size: 14.5px; }
+
+    /* contact + footer */
+    .note { font-size: 12.5px; color: var(--muted); text-align: center; margin: 28px 6px 0; }
+    .note a { color: var(--glow2); }
+    .foot { text-align: center; margin-top: 18px; font: 600 22px var(--hand); color: var(--gold); }
+    .foot a { color: inherit; text-decoration: none; }
+
+    /* glowing mushrooms along the bottom */
+    .shrooms { position: fixed; left: 0; right: 0; bottom: 0; height: 90px; pointer-events: none; z-index: 0; opacity: .45; }
+    .toast {
+      position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 30px); opacity: 0; z-index: 5;
+      background: var(--gold); color: #1b1235; font-weight: 700; padding: 10px 16px; border-radius: 99px; transition: .25s; pointer-events: none;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    :focus-visible { outline: 2px solid var(--glow2); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<svg class="shrooms" viewBox="0 0 400 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M0 90 Q60 70 120 80 T240 76 T400 82 V90Z" fill="#0b1a12"/>
+  <g filter="url(#g)">
+    <rect x="28" y="66" width="5" height="20" rx="2" fill="#d9cfee"/><path d="M18 68a12 10 0 0 1 25 0z" fill="#b78bff"/>
+    <rect x="52" y="74" width="4" height="12" rx="2" fill="#d9cfee"/><path d="M45 76a9 7 0 0 1 18 0z" fill="#6fe0ff"/>
+    <rect x="338" y="62" width="6" height="24" rx="2" fill="#d9cfee"/><path d="M325 64a16 12 0 0 1 32 0z" fill="#ff7ac8"/>
+    <rect x="365" y="72" width="4" height="14" rx="2" fill="#d9cfee"/><path d="M358 74a9 7 0 0 1 18 0z" fill="#b78bff"/>
+    <rect x="300" y="76" width="3" height="10" rx="1.5" fill="#d9cfee"/><path d="M295 78a7 6 0 0 1 14 0z" fill="#6fe0ff"/>
+  </g>
+</svg>
+
+<button class="share" type="button" aria-label="Share this page"><i class="fa-solid fa-arrow-up-from-bracket"></i></button>
+
+<main class="wrap">
+  <header class="top">
+    <div class="avatar"><img alt="Rhi, aka omgitsrhirhi" data-photo></div>
+    <h1>omg<em>its</em>rhirhi</h1>
+    <p class="subtitle" data-bind="subtitle"></p>
+    <p class="tagline" data-bind="tagline"></p>
+    <nav class="socials" data-list="socials" aria-label="Social profiles"></nav>
+    <nav class="chips" aria-label="Jump to">
+      <a href="#codes">🏷️ Codes</a>
+      <a href="#support">💜 Support</a>
+      <a href="#more">✨ More</a>
+      <a href="#contact">✉️ Contact</a>
+    </nav>
+  </header>
+
+  <section id="live" data-section="twitch">
+    <h2>🌙 In the forest</h2>
+    <div class="player" data-twitch></div>
+    <p class="sched" data-bind="schedule"></p>
+  </section>
+
+  <section id="community">
+    <h2>🍄 Hang out</h2>
+    <div data-list="featured"></div>
+  </section>
+
+  <section id="codes">
+    <h2>🏷️ Sponsors & codes</h2>
+    <p class="hint">Tap a code to copy it. Every code and deal I have lives here, so this is the only place you need to check.</p>
+    <div data-list="codes"></div>
+  </section>
+
+  <section id="support">
+    <h2>💜 Support the forest</h2>
+    <p class="hint">Never expected. You being here is enough. 🌿</p>
+    <div data-list="support"></div>
+  </section>
+
+  <section id="more">
+    <h2>✨ More from Rhi</h2>
+    <div data-list="moreLinks"></div>
+  </section>
+
+  <section id="creators">
+    <h2>🎛️ Upgrade your stream</h2>
+    <div class="mini" data-list="group:Upgrade your stream"></div>
+  </section>
+
+  <section id="earn">
+    <h2>🪙 Earn a little extra</h2>
+    <div class="mini" data-list="group:Earn a little extra"></div>
+  </section>
+
+  <section id="video" data-section="youtube">
+    <h2>📼 Latest video</h2>
+    <div class="player" data-youtube></div>
+  </section>
+
+  <section id="contact">
+    <h2>✉️ Brands & collabs</h2>
+    <a class="btn" data-mail><i class="fa-regular fa-envelope"></i><span><strong>Email Rhi</strong><small data-bind="email"></small></span><i class="fa-solid fa-arrow-right go"></i></a>
+  </section>
+
+  <p class="note">Some links here are affiliate or referral links. If you use them, I may earn a small commission or reward at no extra cost to you. Cannabis links are for adults 19+ in Canada only. <a href="/#partners">More on partners</a></p>
+  <p class="foot"><a href="/">omgitsrhirhi.com ✺</a></p>
+</main>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="/content.js"></script>
+<script>
+(function () {
+  const S = window.SITE || {};
+  const L = S.linksPage || {};
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const isExternal = (u) => /^https?:/i.test(u || "");
+  const href = (u) => `href="${esc(u)}"${isExternal(u) ? ' target="_blank" rel="noopener"' : ""}`;
+  const fromRoot = (p) => (!p || isExternal(p) || p.startsWith("/")) ? p : "/" + p;
+
+  const binds = { tagline: S.tagline, subtitle: L.subtitle, schedule: L.schedule, email: S.email };
+  $$("[data-bind]").forEach((el) => { const v = binds[el.dataset.bind]; v ? (el.textContent = v) : el.remove(); });
+  $$("[data-mail]").forEach((el) => (el.href = "mailto:" + (S.email || "")));
+
+  // Photo, with initials if it's missing
+  const img = $("[data-photo]");
+  const noPhoto = () => img.replaceWith(Object.assign(document.createElement("span"), { textContent: "rr" }));
+  if (S.photo) { img.addEventListener("error", noPhoto); img.src = fromRoot(S.photo); } else noPhoto();
+
+  const button = (l, cls = "") => `
+    <a class="btn ${cls}" ${href(l.url)}>
+      <i class="${esc(l.icon || "fa-solid fa-link")}"></i>
+      <span><strong>${esc(l.title)}</strong>${l.note ? `<small>${esc(l.note)}</small>` : ""}</span>
+      <i class="fa-solid fa-arrow-right go"></i>
+    </a>`;
+
+  const groups = S.partnerGroups || [];
+  const groupItems = (name) => (groups.find((g) => g.group === name) || {}).items || [];
+
+  const render = {
+    socials: () => (S.socials || []).map((s) => `<a ${href(s.url)} aria-label="${esc(s.platform)}" title="${esc(s.platform)}"><i class="${esc(s.icon)}"></i></a>`).join(""),
+    featured: () => (S.featuredLinks || []).filter((l) => !(S.support || []).some((x) => x.url === l.url)).map((l, i) => button(l, i === 0 ? "hero" : "")).join(""),
+    support: () => (S.support || []).map((l) => button(l)).join(""),
+    moreLinks: () => (S.moreLinks || []).map((l) => button(l)).join(""),
+    codes: () => groupItems("Discounts & coupons").map((p) => `
+      <div class="code-card">
+        <span class="name">${esc(p.name)}${p.ageNote ? `<span class="age">${esc(p.ageNote)}</span>` : ""}</span>
+        ${p.perk ? `<span class="perk">${esc(p.perk)}</span>` : ""}
+        <span class="cat">${esc(p.category)}</span>
+        <span class="actions">
+          ${p.code && p.code !== "FREE" ? `<button class="pill" type="button" data-code="${esc(p.code)}" aria-label="Copy code ${esc(p.code)}"><i class="fa-regular fa-copy"></i> ${esc(p.code)}</button>` : ""}
+          <a class="pill shop" ${href(p.url)}>${p.code && p.code !== "FREE" ? "Shop" : "Get deal"} →</a>
+        </span>
+      </div>`).join("")
+  };
+
+  $$("[data-list]").forEach((el) => {
+    const key = el.dataset.list;
+    if (key.startsWith("group:")) {
+      el.innerHTML = groupItems(key.slice(6)).map((p) => `
+        <a class="btn" ${href(p.url)}><strong>${esc(p.name)}</strong><small>${esc(p.category)}</small></a>`).join("");
+    } else if (render[key]) el.innerHTML = render[key]();
+    if (!el.innerHTML.trim()) el.closest("section")?.remove();
+  });
+
+  // Twitch player (only works on omgitsrhirhi.com, which Twitch requires)
+  const tw = $("[data-twitch]");
+  const twitch = (S.socials || []).find((s) => s.platform === "Twitch");
+  const channel = twitch ? twitch.url.split("/").filter(Boolean).pop() : "omgitsrhirhi";
+  if (L.twitchPlayer && tw) {
+    const host = location.hostname || "omgitsrhirhi.com";
+    const parents = [...new Set([host, "omgitsrhirhi.com", "www.omgitsrhirhi.com"])].map((p) => "&parent=" + encodeURIComponent(p)).join("");
+    tw.innerHTML = `<iframe src="https://player.twitch.tv/?channel=${encodeURIComponent(channel)}${parents}&muted=true&autoplay=false" title="omgitsrhirhi on Twitch" allowfullscreen loading="lazy"></iframe>`;
+  } else $('[data-section="twitch"]')?.remove();
+
+  // YouTube video
+  const yt = $("[data-youtube]");
+  if (L.youtubeVideo && yt) yt.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(L.youtubeVideo)}" title="Latest omgitsrhirhi video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+  else $('[data-section="youtube"]')?.remove();
+
+  // Copy codes
+  const toast = $(".toast");
+  const say = (t) => { toast.textContent = t; toast.classList.add("show"); clearTimeout(say.t); say.t = setTimeout(() => toast.classList.remove("show"), 1600); };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-code]");
+    if (!b) return;
+    const code = b.dataset.code;
+    const done = () => say(`✨ ${code} copied`);
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(done).catch(() => say(`Code: ${code}`));
+    else say(`Code: ${code}`);
+  });
+
+  // Share button
+  $(".share").addEventListener("click", async () => {
+    const data = { title: "omgitsrhirhi", text: "Come hang in the Cosmic Forest 🍄", url: "https://omgitsrhirhi.com/links/" };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(data.url); say("✨ Link copied"); }
+    } catch (_) {}
+  });
+})();
+</script>
+</body>
+</html>

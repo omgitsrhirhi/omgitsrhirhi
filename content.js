@@ -3,6 +3,8 @@
    Edit this file to update your links, stats, partners and shop.
    No coding needed: change the text between the quotes and save.
    Anything left as null or "" is hidden automatically on the site.
+   This one file feeds BOTH the main site and the links page
+   (omgitsrhirhi.com/links), so you only ever update things once.
    ===================================================================== */
 
 window.SITE = {
@@ -47,6 +49,34 @@ window.SITE = {
     { title: "Ko-fi", note: "Hire me for digital projects & stream help", url: "https://ko-fi.com/omgitsrhirhi", icon: "fa-solid fa-mug-hot" }
   ],
 
+  /* ---------- LINKS PAGE ONLY (omgitsrhirhi.com/links) ----------
+     This is your Beacons replacement. Socials, featured links and
+     partner codes above show up there automatically. */
+  linksPage: {
+    // Shows a live Twitch player at the top of the links page.
+    twitchPlayer: true,
+    // A YouTube video to feature (the bit after v= in the link). null hides it.
+    youtubeVideo: "omTZoAK4NBQ",
+    // Little line under your name.
+    subtitle: "woodland witch · rave queen · wizard101 nerd 🍄",
+    // Shows under the Twitch player.
+    schedule: "🧙‍♀️ Wizard Wednesdays · bonus Saturdays"
+  },
+
+  // "Support the forest" buttons on the links page (same as !wishlist in chat)
+  support: [
+    { title: "Throne wishlist", note: "Send a little something from the wishlist", url: "https://throne.com/omgitsrhirhi", icon: "fa-solid fa-gift" },
+    { title: "Feed Rhi", note: "Treat me to a snack or a meal on stream", url: "https://treatstream.com/t/treat/omgitsrhirhi", icon: "fa-solid fa-pizza-slice" },
+    { title: "Ko-fi", note: "Buy me a coffee", url: "https://ko-fi.com/omgitsrhirhi", icon: "fa-solid fa-mug-hot" }
+  ],
+
+  // Extra buttons on the links page (your own projects & services)
+  moreLinks: [
+    { title: "Rewind Magic", note: "Free 90s/2000s-style TV, books, music & chat", url: "https://rewindmagic.ca", icon: "fa-solid fa-tv" },
+    { title: "Hire Rhi", note: "Overlays, emotes, editing & websites", url: "https://www.etsy.com/ca/shop/EponaMultimedia", icon: "fa-solid fa-palette" },
+    { title: "Media kit & brand work", note: "For brands and partners", url: "/#media-kit", icon: "fa-solid fa-briefcase" }
+  ],
+
   /* ---------- MEDIA KIT ---------- */
   tags: ["Canada", "Twitch", "Gaming", "Music discovery", "Lifestyle", "Nostalgia", "Creator tools", "Millennial"],
   kitBio: "rhirhi is a Canadian streamer and digital creator making cozy, curious, never-boring content across gaming, music discovery, nostalgia and everyday side quests. Her community values authenticity and good recommendations — which makes them a natural fit for brands that are genuinely worth trying.",
@@ -76,16 +106,17 @@ window.SITE = {
   ratesNote: "Rates and packages available on request — let's build something that fits.",
 
   /* ---------- PARTNERS & AFFILIATES ----------
-     code: a discount code to show (or null). Group names become headings. */
+     code: a discount code to show (or null). Group names become headings.
+     ageNote: shows a small age warning on the links page (e.g. "19+"). */
   partnerGroups: [
     {
       group: "Discounts & coupons",
       items: [
-        { name: "GFUEL", category: "Energy & hydration", url: "https://www.gfuel.com/RHIRHI", code: "RHIRHI" },
-        { name: "Herb Approach", category: "Cannabis (Canada, 19+)", url: "https://herbapproach.com/?raf=ref5082213", code: null },
-        { name: "Naked Cannabis", category: "Cannabis (Canada, 19+)", url: "https://stamped.io/ref/EFFjlTkm", code: null },
-        { name: "Forage Hyperfoods", category: "Mushroom wellness", url: "https://prz.io/ZZNb5qvuG", code: null },
-        { name: "Wealthsimple", category: "Investing & money", url: "https://wealthsimple.com/invite/AXTGLK", code: null }
+        { name: "GFUEL", category: "Energy & hydration", url: "https://www.gfuel.com/RHIRHI", code: "RHIRHI", perk: "20% off" },
+        { name: "Herb Approach", category: "Cannabis (Canada, 19+)", url: "https://herbapproach.com/?raf=ref5082213", code: null, perk: "$25+ off your order", ageNote: "19+" },
+        { name: "Naked Cannabis", category: "Cannabis (Canada, 19+)", url: "https://stamped.io/ref/EFFjlTkm", code: null, perk: "$40 off your order", ageNote: "19+" },
+        { name: "Forage Hyperfoods", category: "Mushroom wellness", url: "https://prz.io/ZZNb5qvuG", code: null, perk: "Canadian mushroom wellness" },
+        { name: "Wealthsimple", category: "Investing & money", url: "https://wealthsimple.com/invite/AXTGLK", code: null, perk: "Get $25 when you open an account" }
       ]
     },
     {
